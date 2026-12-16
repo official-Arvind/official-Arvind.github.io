@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arvind Ji — Systems &amp; Android Engineer</title>
+  <meta name="description" content="Arvind Ji (@official-Arvind) — Founder @ Jigar Corporation. Building Android internals, Xposed/LSPosed modules, kernel tuners, MCP servers, and high-speed native tools." />
+  <meta property="og:title" content="Arvind Ji — Systems & Android Engineer" />
+  <meta property="og:description" content="Android internals, Xposed/LSPosed modules, kernel tuning, MCP servers, and native tooling." />
+  <meta property="og:url" content="https://official-arvind.github.io/" />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/176302459?v=4" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- FLOATING NAV -->
+  <header class="nav-wrap">
+    <nav class="nav-pill" aria-label="Primary">
+      <a class="nav-brand" href="#top">
+        <img src="https://avatars.githubusercontent.com/u/176302459?v=4" alt="" width="24" height="24" />
+        <span>Arvind Ji</span>
+      </a>
+      <div class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#upstream">Upstream</a>
+        <a href="#repos">Repositories</a>
+        <a href="#activity">Activity</a>
+      </div>
+      <button id="cmd-trigger" class="cmd-btn" type="button" aria-label="Open command palette">
+        <span>Search</span>
+        <kbd>⌘K</kbd>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top" class="shell">
+    <!-- EDITORIAL HERO -->
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow-pill">
+          <span class="pulse"></span>
+          <span>@Jigar-Corp · India</span>
+        </div>
+        <h1>
+          Arvind Ji<span class="serif-accent"> — Systems &amp; Android Engineer.</span>
+        </h1>
+        <p class="hero-quote">“If your phone isn’t rooted, you don’t own it.”</p>
+        <p class="hero-desc">
+          Building low-level Android modules, Xposed/LSPosed hooks, kernel &amp; thermal tuners,
+          MCP AI agent servers, and zero-bloat native desktop tooling.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#work">Selected Work</a>
+          <a class="btn ghost" href="https://github.com/official-Arvind" target="_blank" rel="noopener">
+            GitHub <span class="arrow">↗</span>
+          </a>
+          <button id="copy-email" class="btn ghost" type="button">
+            <span id="copy-email-label">itz.arvindji@gmail.com</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- LIVE TELEMETRY SPEC PANEL -->
+      <aside class="spec-panel spotlight" aria-label="GitHub telemetry">
+        <div class="spec-head">
+          <span class="mono muted">GITHUB TELEMETRY</span>
+          <span class="live-chip">LIVE API</span>
+        </div>
+        <div class="spec-stats">
+          <div class="stat-cell">
+            <span class="stat-num" id="m-repos">27</span>
+            <span class="stat-lbl">Public Repos</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-num" id="m-stars">48</span>
+            <span class="stat-lbl">Total Stars</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-num" id="m-followers">8</span>
+            <span class="stat-lbl">Followers</span>
+          </div>
+        </div>
+
+        <div class="lang-block">
+          <div class="lang-head">
+            <span class="mono muted">LANGUAGE DISTRIBUTION</span>
+            <span class="mono muted" id="m-primary">Java · Python · Kotlin</span>
+          </div>
+          <div class="lang-bar" id="lang-bar"></div>
+          <div class="lang-legend" id="lang-legend"></div>
+        </div>
+
+        <div class="spec-foot">
+          <span class="mono muted">LATEST PUBLIC PUSH</span>
+          <span class="mono" id="m-latest">syncing...</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- SELECTED FLAGSHIP WORK (ASYMMETRIC BENTO) -->
+    <section id="work" class="section">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">SELECTED WORK</span>
+          <h2>Flagship Open Source</h2>
+        </div>
+        <p class="sec-note">High-impact public projects across Android internals, AI agents, and native tooling.</p>
+      </div>
+
+      <div class="bento">
+        <article class="card span-2 spotlight" data-repo="UPIPaymentAlert">
+          <div class="card-top">
+            <span class="cat-tag">Android · Offline-First</span>
+            <span class="star-pill" data-star="UPIPaymentAlert">★ 9</span>
+          </div>
+          <h3>UPIPaymentAlert</h3>
+          <p>
+            Offline-first Android utility for instant UPI payment voice announcements. Uses dual SMS and Notification listeners with independent volume overrides and segmented speech-rate control — zero cloud tracking.
+          </p>
+          <div class="card-bottom">
+            <div class="stack-pills">
+              <span>Java</span><span>Android SDK</span><span>NotificationListener</span>
+            </div>
+            <div class="card-links">
+              <a href="https://official-arvind.github.io/UPIPaymentAlert/" target="_blank" rel="noopener">Live Site ↗</a>
+              <a href="https://github.com/official-Arvind/UPIPaymentAlert" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card span-2 spotlight" data-repo="instagram-mcp">
+          <div class="card-top">
+            <span class="cat-tag">AI Agents · MCP</span>
+            <span class="star-pill" data-star="instagram-mcp">★ 6</span>
+          </div>
+          <h3>instagram-mcp</h3>
+          <p>
+            Full-featured Model Context Protocol server exposing 68+ Instagram automation tools to AI agents — publishing, DMs, stories, reels, highlights, and account search built on FastMCP and <code>instagrapi</code>.
+          </p>
+          <div class="card-bottom">
+            <div class="stack-pills">
+              <span>Python</span><span>FastMCP</span><span>instagrapi</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/official-Arvind/instagram-mcp" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spotlight" data-repo="CameraTools">
+          <div class="card-top">
+            <span class="cat-tag">Xposed · Camera</span>
+            <span class="star-pill" data-star="CameraTools">★ 5</span>
+          </div>
+          <h3>CameraTools</h3>
+          <p>
+            Xposed module unlocking gated Xiaomi camera hardware capabilities including 50MP Normal mode and 4K 60FPS recording.
+          </p>
+          <div class="card-bottom">
+            <div class="stack-pills"><span>Java</span><span>Xposed</span></div>
+            <div class="card-links">
+              <a href="https://github.com/official-Arvind/CameraTools" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spotlight" data-repo="ruby-camera-4k60">
+          <div class="card-top">
+            <span class="cat-tag">LSPosed · Kernel</span>
+            <span class="star-pill" data-star="ruby-camera-4k60">★ 4</span>
+          </div>
+          <h3>Ruby Hardware Suite</h3>
+          <p>
+            <code>ruby-camera-4k60</code>, <code>ruby-ultra-tune</code>, and reverse-engineering reference unlocking 4K60 video, scheduler tuning, and thermal relief on MT6877.
+          </p>
+          <div class="card-bottom">
+            <div class="stack-pills"><span>Java</span><span>Shell</span><span>MT6877</span></div>
+            <div class="card-links">
+              <a href="https://github.com/official-Arvind/ruby-camera-4k60" target="_blank" rel="noopener">4K60 ↗</a>
+              <a href="https://github.com/official-Arvind/ruby-ultra-tune" target="_blank" rel="noopener">Tune ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spotlight" data-repo="jigar-tools">
+          <div class="card-top">
+            <span class="cat-tag">PowerShell · ADB</span>
+            <span class="star-pill" data-star="jigar-tools">★ 4</span>
+          </div>
+          <h3>jigar-tools</h3>
+          <p>
+            High-throughput Android backup &amp; restore suite engineered in PowerShell for power users who refuse to wait on stock tools.
+          </p>
+          <div class="card-bottom">
+            <div class="stack-pills"><span>PowerShell</span><span>ADB</span></div>
+            <div class="card-links">
+              <a href="https://official-arvind.github.io/jigar-tools/" target="_blank" rel="noopener">Site ↗</a>
+              <a href="https://github.com/official-Arvind/jigar-tools" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spotlight" data-repo="PhoneSpeakerMic">
+          <div class="card-top">
+            <span class="cat-tag">Audio · Low-Latency</span>
+            <span class="star-pill" data-star="PhoneSpeakerMic">★ 2</span>
+          </div>
+          <h3>PhoneSpeakerMic</h3>
+          <p>
+            5ms ultra-low-latency Android-to-PC microphone and speaker bridge supporting both Wi-Fi and USB with automatic speaker mute.
+          </p>
+          <div class="card-bottom">
+            <div class="stack-pills"><span>Python</span><span>Android</span><span>Audio</span></div>
+            <div class="card-links">
+              <a href="https://official-arvind.github.io/PhoneSpeakerMic/" target="_blank" rel="noopener">Site ↗</a>
+              <a href="https://github.com/official-Arvind/PhoneSpeakerMic" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spotlight" data-repo="omni-sync">
+          <div class="card-top">
+            <span class="cat-tag">Desktop · Cross-Platform</span>
+            <span class="star-pill" data-star="omni-sync">★ 1</span>
+          </div>
+          <h3>omni-sync</h3>
+          <p>
+            Cross-platform Android sync controller combining a Wails v2 desktop UI, Python CLI, and Go module with a 6-phase lifecycle.
+          </p>
+          <div class="card-bottom">
+            <div class="stack-pills"><span>Kotlin</span><span>Go</span><span>Wails v2</span></div>
+            <div class="card-links">
+              <a href="https://github.com/official-Arvind/omni-sync" target="_blank" rel="noopener">Source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card spotlight" data-repo="WIN-B_M">
+          <div class="card-top">
+            <span class="cat-tag">Windows · UEFI</span>
+            <span class="star-pill" data-star="WIN-B_M">★ 2</span>
+          </div>
+          <h3>WIN-B_M &amp; director-ai</h3>
+          <p>
+            Custom Windows UEFI boot logo &amp; logon animation engine alongside a zero-backend dual-AI interactive storytelling web app.
+          </p>
+          <div class="card-bottom">
+            <div class="stack-pills"><span>PowerShell</span><span>TypeScript</span></div>
+            <div class="card-links">
+              <a href="https://github.com/official-Arvind/WIN-B_M" target="_blank" rel="noopener">WIN-B_M ↗</a>
+              <a href="https://official-Arvind.github.io/director-ai/" target="_blank" rel="noopener">director-ai ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- UPSTREAM PR CALLOUT -->
+    <section id="upstream" class="section">
+      <div class="pr-card spotlight">
+        <div class="pr-meta">
+          <span class="pr-merged">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/></svg>
+            Merged Upstream PR
+          </span>
+          <span class="mono muted">hxreborn/biometric-app-lock #50</span>
+        </div>
+        <div class="pr-body">
+          <h3>Native OEM Face Unlock for Samsung &amp; Xiaomi</h3>
+          <p>
+            Engineered and shipped native OEM Face Unlock integration inside the open-source Xposed biometric app-lock module, extending biometric compatibility beyond standard fingerprint APIs.
+          </p>
+        </div>
+        <a class="btn ghost" href="https://github.com/hxreborn/biometric-app-lock/pull/50" target="_blank" rel="noopener">
+          Inspect Pull Request ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- LIVE REPOSITORY INDEX -->
+    <section id="repos" class="section">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">INDEX</span>
+          <h2>All Public Repositories</h2>
+        </div>
+        <div class="repo-controls">
+          <div class="lang-filters" id="lang-filters"></div>
+          <input id="repo-search" type="search" placeholder="Filter by name or topic..." aria-label="Filter repositories" />
+        </div>
+      </div>
+
+      <div class="repo-list" id="repo-list">
+        <div class="repo-empty">Loading repositories from GitHub API...</div>
+      </div>
+    </section>
+
+    <!-- CONTRIBUTION ACTIVITY -->
+    <section id="activity" class="section">
+      <div class="sec-head">
+        <div>
+          <span class="sec-kicker">ACTIVITY</span>
+          <h2>Contribution Graph</h2>
+        </div>
+        <a class="mono link-subtle" href="https://github.com/official-Arvind" target="_blank" rel="noopener">github.com/official-Arvind ↗</a>
+      </div>
+      <div class="graph-card spotlight">
+        <img src="https://raw.githubusercontent.com/official-Arvind/official-Arvind/output/github-snake-dark.svg" alt="GitHub contribution snake" loading="lazy" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <div class="foot-left">
+      <span class="mono">Arvind Ji · @Jigar-Corp</span>
+      <span class="muted">India</span>
+    </div>
+    <div class="foot-right mono">
+      <a href="mailto:itz.arvindji@gmail.com">Email</a>
+      <a href="https://github.com/official-Arvind" target="_blank" rel="noopener">GitHub</a>
+      <button id="foot-cmd" type="button">⌘K Palette</button>
+    </div>
+  </footer>
+
+  <!-- COMMAND PALETTE MODAL -->
+  <div id="cmd-backdrop" class="cmd-backdrop" hidden>
+    <div class="cmd-modal" role="dialog" aria-modal="true" aria-label="Command palette">
+      <div class="cmd-input-wrap">
+        <span class="mono muted">&gt;</span>
+        <input id="cmd-input" type="text" placeholder="Search repositories or run a command..." autocomplete="off" spellcheck="false" />
+        <kbd>ESC</kbd>
+      </div>
+      <div id="cmd-results" class="cmd-results" role="listbox"></div>
+      <div class="cmd-foot mono muted">
+        <span>↑↓ navigate</span>
+        <span>↵ open</span>
+        <span>esc close</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
