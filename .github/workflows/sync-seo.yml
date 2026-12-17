@@ -1,0 +1,31 @@
+name: Auto-Sync SEO Sitemap
+
+on:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh sitemap.xml from live public repos
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sync_sitemap.py
+      - name: Commit & push if changed
+        run: |
+          git config user.name "Arvind Ji"
+          git config user.email "176302459+official-Arvind@users.noreply.github.com"
+          if ! git diff --quiet sitemap.xml; then
+            git add sitemap.xml
+            git commit -m "chore(seo): auto-sync sitemap with latest public repos"
+            git push
+          fi
